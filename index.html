@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akash Garments | Fashion Store</title>
+<meta name="description" content="Akash Garments - stylish clothing at great prices.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f7f5f2;color:#171717}
+header{background:#111;color:#fff;position:sticky;top:0;z-index:10}
+.nav{max-width:1150px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:24px;font-weight:800;letter-spacing:1px}.nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{background:linear-gradient(120deg,#171717,#3a3028);color:white;padding:75px 20px}
+.hero-inner{max-width:1150px;margin:auto}.tag{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#d8b47b}
+h1{font-size:48px;line-height:1.05;margin:12px 0}.hero p{max-width:550px;color:#ddd;font-size:17px;line-height:1.6}
+.btn{display:inline-block;background:#c99b5b;color:#111;padding:13px 22px;border-radius:5px;text-decoration:none;font-weight:700;margin-top:10px}
+section{max-width:1150px;margin:auto;padding:50px 20px}.section-title{text-align:center;margin-bottom:30px}
+.section-title h2{font-size:30px;margin:0 0 8px}.section-title p{color:#666}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{background:#222;color:white;padding:28px 15px;border-radius:8px;text-align:center;font-weight:700}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 5px 20px #00000012}
+.photo{height:260px;background:#e8e3dc;display:flex;align-items:center;justify-content:center;color:#777;font-size:14px}
+.info{padding:16px}.info h3{margin:0 0 8px}.price{font-weight:800;font-size:19px}.muted{color:#777;font-size:13px}
+.buy{display:block;text-align:center;background:#111;color:#fff;padding:11px;border-radius:5px;text-decoration:none;margin-top:12px}
+.about{background:#111;color:white;max-width:none}.about-inner{max-width:1150px;margin:auto;padding:55px 20px}.about p{color:#ccc;line-height:1.7;max-width:750px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}.box{background:white;padding:25px;border-radius:10px}
+footer{background:#111;color:#bbb;text-align:center;padding:25px;font-size:13px}
+@media(max-width:800px){h1{font-size:38px}.categories,.products{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr}.nav a{margin-left:10px}}
+@media(max-width:480px){.categories,.products{grid-template-columns:1fr 1fr}.photo{height:210px}.nav a{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="nav">
+<div class="logo">AKASH GARMENTS</div>
+<nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div>
+</header>
+
+<div class="hero">
+<div class="hero-inner">
+<div class="tag">New collection • Great prices</div>
+<h1>Style that fits<br>your everyday.</h1>
+<p>Discover fashionable garments from Akash Garments. Browse the collection, choose your size and place your order online.</p>
+<a class="btn" href="#shop">Shop Now</a>
+</div>
+</div>
+
+<section>
+<div class="section-title"><h2>Shop by Category</h2><p>Find your everyday favourites.</p></div>
+<div class="categories">
+<div class="cat">T-Shirts</div><div class="cat">Shirts</div><div class="cat">Hoodies</div><div class="cat">Track Pants</div>
+</div>
+</section>
+
+<section id="shop">
+<div class="section-title"><h2>Featured Collection</h2><p>Replace these sample products with your actual stock and photos.</p></div>
+<div class="products">
+<div class="card"><div class="photo">PRODUCT PHOTO</div><div class="info"><h3>Premium T-Shirt</h3><div class="price">₹699</div><div class="muted">Sizes S–XXL</div><a class="buy" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Akash%20Garments%2C%20I%20want%20the%20Premium%20T-Shirt." target="_blank">Order on WhatsApp</a></div></div>
+<div class="card"><div class="photo">PRODUCT PHOTO</div><div class="info"><h3>Casual Shirt</h3><div class="price">₹999</div><div class="muted">Sizes M–XXL</div><a class="buy" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Akash%20Garments%2C%20I%20want%20the%20Casual%20Shirt." target="_blank">Order on WhatsApp</a></div></div>
+<div class="card"><div class="photo">PRODUCT PHOTO</div><div class="info"><h3>Oversized T-Shirt</h3><div class="price">₹799</div><div class="muted">Sizes M–XXL</div><a class="buy" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Akash%20Garments%2C%20I%20want%20the%20Oversized%20T-Shirt." target="_blank">Order on WhatsApp</a></div></div>
+<div class="card"><div class="photo">PRODUCT PHOTO</div><div class="info"><h3>Hoodie</h3><div class="price">₹1,299</div><div class="muted">Sizes M–XXL</div><a class="buy" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Akash%20Garments%2C%20I%20want%20the%20Hoodie." target="_blank">Order on WhatsApp</a></div></div>
+</div>
+</section>
+
+<div class="about" id="about"><div class="about-inner">
+<div class="tag">About us</div><h2>Akash Garments</h2>
+<p>Fashionable clothing for everyday wear, with a focus on value, style and easy ordering. Add your shop address, Instagram handle, return policy and genuine product information here.</p>
+</div></div>
+
+<section id="contact">
+<div class="section-title"><h2>Order & Contact</h2><p>Ready to shop? Contact us directly.</p></div>
+<div class="contact">
+<div class="box"><h3>📱 WhatsApp Orders</h3><p>Replace the placeholder number in this website with your shop's WhatsApp number.</p><a class="btn" href="https://wa.me/91XXXXXXXXXX" target="_blank">Chat on WhatsApp</a></div>
+<div class="box"><h3>💳 Online Payment</h3><p>For UPI, cards and net banking, connect a payment gateway such as Razorpay/PayU/Cashfree through your e-commerce platform.</p><p class="muted">Payment gateway setup is not active in this demo website.</p></div>
+</div>
+</section>
+
+<footer>© 2026 Akash Garments. All rights reserved.</footer>
+</body>
+</html>
